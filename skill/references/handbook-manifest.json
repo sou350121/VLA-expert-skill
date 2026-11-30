@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source_repo": "https://github.com/sou350121/VLA-Handbook",
-  "source_commit": "d202ce945667649ad6c8ce858e676fc03391e301",
-  "synced_date": "2026-11-29",
+  "source_commit": "b586a36d03e22957b11732ce7556a944ba617a67",
+  "synced_date": "2026-11-30",
   "counts": {
-    "theory_markdown": 881,
-    "dissections": 711,
+    "theory_markdown": 882,
+    "dissections": 712,
     "company_markdown": 13,
-    "indexed_files": 986
+    "indexed_files": 987
   },
   "source_hashes": {
     "companies/README.md": "a65ddd199669bf954425589c1a0fcdcb15cbab7c567fa525663429311c663d38",
@@ -29,7 +29,7 @@
     "deployment/camera_calibration_eye_in_hand.md": "4fd77986e06036cc8d5d06ae5153723116b207b7cd47cb033d7cc113951766eb",
     "deployment/community_field_notes_english.md": "1705ef13f9dc735e3ade99f372fce9d48b1241f7de7982b64b96bf18f9809bf8",
     "deployment/community_field_notes_github.md": "925384835212d909873a62aa50b3edf86c68f62b0f343b313ef6e5ce869bf1a5",
-    "deployment/community_field_notes_xiaohongshu.md": "cfee052216d61f1477a88334bfd027d56037a52c4a434e25ccb089a409d21ec5",
+    "deployment/community_field_notes_xiaohongshu.md": "1890125211bb9ae0d5f6b740ec08f4f82b0a50d193e44819fc25d9994e6d4a01",
     "deployment/contact_rich_data_collection_2026.md": "c7b571d1c19a466e1f295b00bbf72e196ce2ce154a44c3b730ed5cada38f5ec8",
     "deployment/data_collection_solutions.md": "31ad84c6c4af1337b59de5c2f8c786042635caba1ef83cdc7e48033a1f18a565",
     "deployment/dexrobot_dexhand021_production_dexhand_2026.md": "69d4d1aa4420320b7d0d67eefd645ecd556a8889cea74d7be11f825d4d802b8c",
@@ -115,8 +115,8 @@
     "reports/biweekly/reflection_2026-10-21.md": "c4e1accc3cf3a88e7d075698af4d6268d9d25bb2323e92c22f4966e688216617",
     "reports/biweekly/reflection_2026-11-04.md": "0c3bea09bb96b9e18c493a1de472b80a1f6b7fb986c407fe817ff12d653ffb59",
     "reports/biweekly/reflection_2026-11-18.md": "c3ffbf3c072e2c067ee0f2cf17f9d23d3c54cc64111bd9d6de4d7ac94f596b4c",
-    "theory/README.md": "3edf1131135bfac8d10a2758c4bd01894f30339df12b1cd255ae6b05341814f0",
-    "theory/benchmark_tracker.md": "81a5dfdef78b7dc64b7454b02fe1f2ecf91205210ba9197920b5716670bcf675",
+    "theory/README.md": "8f2e1c2c1cec98ea6ae6976b64f2fb45b2632b550681ced5138c436a0523d6b1",
+    "theory/benchmark_tracker.md": "931112ccd863a1340cc7b8eabea394b306773b2d9ea2baa8cded4731080c8460",
     "theory/deployment/README.md": "df877d2100e47bc2bf6f9efad75ee1975fa94cb0597febb0405e4156f7af7f28",
     "theory/deployment/adapting_video_models_for_robot_control_via_motion_guided_as_dissection.md": "af3e52e488c1ef1ed1a26aad3569e95b1d70346c2ba22c147bebbe2c0a9cb149",
     "theory/deployment/aegis_a_backup_reflex_for_physical_ai_dissection.md": "f8b7e2c7d8b5bf14468f23d6c0cca9cd4585b1534b5788af4c69e747ebfe81be",
@@ -882,7 +882,7 @@
     "theory/vla-core/what_should_robot_policies_learn_to_predict_rethinking_super_dissection.md": "62d7669b265435e3c5d847a2c646e18191095dfda0c58f5d4e65937ca6754ef2",
     "theory/vla-core/world_pilot_steering_vision_language_action_models_with_worl_dissection.md": "74a9de1c499d35e091bd23120116c742847301d585c8e0ed4f5d02fa6edefe3b",
     "theory/vla-core/xiaomi_robotics_0_dissection.md": "b6068211281505a540304accae37ddac6d057aeebab195a05da249577d2bca4a",
-    "theory/world-model/README.md": "b5b6d94ea97631f7c0d39c462454845b4f4665b4140cd7d997fc49071de5cf97",
+    "theory/world-model/README.md": "064edbfeae9ac32a13601682601b7e29bd6c3c664396e71c4cb4f5b04ca3dae9",
     "theory/world-model/accerl_a_distributed_asynchronous_reinforcement_learning_and_dissection.md": "7fe792b2562e4f08c6d6326b1fb708647abc337673e377d02f939c69740d8bee",
     "theory/world-model/aeroact_action_centered_world_action_models_for_language_con_dissection.md": "64bf3b6684a18d842aa4c59860d12c1fcec0310a4345de05a3473b17ab556d6b",
     "theory/world-model/agent_world_model_infinity_synthetic_environments_for_agenti_dissection.md": "ad0f2e4bd9839f987b74361f0166aec9e2d27401b3b204d71b3eff678037ca4d",
@@ -899,6 +899,7 @@
     "theory/world-model/dreamexe_can_video_generation_models_dream_executable_robot_dissection.md": "dc84f0370bfb418c7ba71c2925fb38e004405fd29e63f18bb64903f3fdde7e03",
     "theory/world-model/dreamx_phi_10_action_conditioned_video_world_model_for_robot_dissection.md": "d3ccd7e78a91df3d56dae315e100d88df7a88571538995aea852be5c49ba42a7",
     "theory/world-model/dreamzero_world_action_models_zero_shot_policies_2026.md": "94aa8a21921027f2a0dc3eadf9b387de173bebc7d09a5fe8759813c508aee223",
+    "theory/world-model/driftwam_faster_world_action_models_via_action_aware_video_d_dissection.md": "c37c93ef813d131553486c915f514ef93bb46e6da39627b82225d53ddb1d1383",
     "theory/world-model/driftworld_fast_world_modeling_through_drifting_dissection.md": "b8282404508cd0c50d28a985d4eb0189a14a763b57164d8398d440a5613edfb6",
     "theory/world-model/drill_training_world_models_to_improve_policies_not_predict_dissection.md": "bf341ecd39d66079454e73554480c9151b3fcd0b2d12eb12e1f13140cd6a736b",
     "theory/world-model/drivedreamer_policy_a_geometry_grounded_world_action_model_f_dissection.md": "389154f1e6e665df4626968d51df8bf674749ba25b11aa952169a5fbc8c41231",
@@ -1028,7 +1029,7 @@
   "provider": "deepseek-flash",
   "belief_recalibrated": false,
   "artifacts": {
-    "skill/references/HANDBOOK_CURRENT.md": "6f178c22c0cb032f66684b3f80322cb52c04d3ce41695664ccce436a75185d10",
-    "skill/references/HANDBOOK_INDEX.md": "25cccb7055ca5402e7795e2f86ed380589f20b7a98de6dbbb916f9751d5bbcda"
+    "skill/references/HANDBOOK_CURRENT.md": "87ad6b2d9b4e93fde20f8d969ec70b8376ed56f25ce5dedc4a9e685b28d1a0db",
+    "skill/references/HANDBOOK_INDEX.md": "114cacd9fee8c1f41b34d58842ddb3aa668d4d67ac08c0e087f0d2bd43a8116e"
   }
 }
