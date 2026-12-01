@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "source_repo": "https://github.com/sou350121/VLA-Handbook",
-  "source_commit": "b586a36d03e22957b11732ce7556a944ba617a67",
-  "synced_date": "2026-11-30",
+  "source_commit": "016e58c1e7f5b7ae0222077124c9ecf11cb7911f",
+  "synced_date": "2026-12-01",
   "counts": {
     "theory_markdown": 882,
     "dissections": 712,
@@ -29,7 +29,7 @@
     "deployment/camera_calibration_eye_in_hand.md": "4fd77986e06036cc8d5d06ae5153723116b207b7cd47cb033d7cc113951766eb",
     "deployment/community_field_notes_english.md": "1705ef13f9dc735e3ade99f372fce9d48b1241f7de7982b64b96bf18f9809bf8",
     "deployment/community_field_notes_github.md": "925384835212d909873a62aa50b3edf86c68f62b0f343b313ef6e5ce869bf1a5",
-    "deployment/community_field_notes_xiaohongshu.md": "1890125211bb9ae0d5f6b740ec08f4f82b0a50d193e44819fc25d9994e6d4a01",
+    "deployment/community_field_notes_xiaohongshu.md": "b3e6861c62509c84e0eebc3ca46deb3c86fd232fac1dc529051b0b1daef95894",
     "deployment/contact_rich_data_collection_2026.md": "c7b571d1c19a466e1f295b00bbf72e196ce2ce154a44c3b730ed5cada38f5ec8",
     "deployment/data_collection_solutions.md": "31ad84c6c4af1337b59de5c2f8c786042635caba1ef83cdc7e48033a1f18a565",
     "deployment/dexrobot_dexhand021_production_dexhand_2026.md": "69d4d1aa4420320b7d0d67eefd645ecd556a8889cea74d7be11f825d4d802b8c",
@@ -116,7 +116,7 @@
     "reports/biweekly/reflection_2026-11-04.md": "0c3bea09bb96b9e18c493a1de472b80a1f6b7fb986c407fe817ff12d653ffb59",
     "reports/biweekly/reflection_2026-11-18.md": "c3ffbf3c072e2c067ee0f2cf17f9d23d3c54cc64111bd9d6de4d7ac94f596b4c",
     "theory/README.md": "8f2e1c2c1cec98ea6ae6976b64f2fb45b2632b550681ced5138c436a0523d6b1",
-    "theory/benchmark_tracker.md": "931112ccd863a1340cc7b8eabea394b306773b2d9ea2baa8cded4731080c8460",
+    "theory/benchmark_tracker.md": "9ce376a3d1ed5d23ab9721e39d62fbf3edae45500fb590f92e74201b2b6b66c3",
     "theory/deployment/README.md": "df877d2100e47bc2bf6f9efad75ee1975fa94cb0597febb0405e4156f7af7f28",
     "theory/deployment/adapting_video_models_for_robot_control_via_motion_guided_as_dissection.md": "af3e52e488c1ef1ed1a26aad3569e95b1d70346c2ba22c147bebbe2c0a9cb149",
     "theory/deployment/aegis_a_backup_reflex_for_physical_ai_dissection.md": "f8b7e2c7d8b5bf14468f23d6c0cca9cd4585b1534b5788af4c69e747ebfe81be",
@@ -282,7 +282,7 @@
     "theory/foundation/open_humanscale_an_open_recipe_for_scaling_human_and_robot_e_dissection.md": "d873e9cfdedc3e3066b73797fee0f4d394bbb367b978ee7c1074abba30e23a65",
     "theory/foundation/oxygen_unified_kv_cache_management_for_vla_inference_under_m_dissection.md": "900ef0fe3b0b1ec81a8f5043ebfd91471dbe79e27b9341f542ddfd2e31eb5a9e",
     "theory/foundation/paiworld_a_3d_consistent_world_foundation_model_for_robotic_dissection.md": "40baa2783f74ecf0808862f037288432986f9c65cd72fac032e9626e3585fa85",
-    "theory/foundation/paper_index.md": "aee16119edf0c772322c404358d2fd4e5b12281e313115424b86ad7e93c0d78a",
+    "theory/foundation/paper_index.md": "7e090bc576a1a51591273e89e0a2b7cac1fdb623d552fc1e7af2797e0e46da01",
     "theory/foundation/particlesplat_self_supervised_object_centric_latent_particle_dissection.md": "32a84a2a5077e3c785533004839d3811cfbda305adb2e8460d2920dc71820640",
     "theory/foundation/peft_lora.md": "eb1196abe182554bc2df34d25118923a30199182b490714d540716d507e57e44",
     "theory/foundation/play2perfect_what_matters_in_dexterous_play_pretraining_for_dissection.md": "910a060921d6bf60c49b8f1399e036d3dfd8509617ba047546666660b262e079",
@@ -1029,7 +1029,7 @@
   "provider": "deepseek-flash",
   "belief_recalibrated": false,
   "artifacts": {
-    "skill/references/HANDBOOK_CURRENT.md": "87ad6b2d9b4e93fde20f8d969ec70b8376ed56f25ce5dedc4a9e685b28d1a0db",
-    "skill/references/HANDBOOK_INDEX.md": "114cacd9fee8c1f41b34d58842ddb3aa668d4d67ac08c0e087f0d2bd43a8116e"
+    "skill/references/HANDBOOK_CURRENT.md": "9a6bc73797c1fc1707f887353bb5f346bd472f026cf57e9652272cd7cd8a5a0a",
+    "skill/references/HANDBOOK_INDEX.md": "66541fc0a62c4f6e1bd8f1ab2178caff9273551453463b78ac6e480f4d444211"
   }
 }
