@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "source_repo": "https://github.com/sou350121/VLA-Handbook",
-  "source_commit": "016e58c1e7f5b7ae0222077124c9ecf11cb7911f",
-  "synced_date": "2026-12-01",
+  "source_commit": "6d14dbeb9218b512d88b0b7443e3804f82dd8c1e",
+  "synced_date": "2026-12-02",
   "counts": {
     "theory_markdown": 882,
     "dissections": 712,
     "company_markdown": 13,
-    "indexed_files": 987
+    "indexed_files": 989
   },
   "source_hashes": {
     "companies/README.md": "a65ddd199669bf954425589c1a0fcdcb15cbab7c567fa525663429311c663d38",
     "companies/asia.md": "28a2aec79ac1f3b2cb63096fa382250dbad7089ce000571014f0f0a61d87ce00",
-    "companies/china.md": "86e7118ede90e6b2594fe9a7e62c9cee07778ab7e94c71b5ce425b6f69b31428",
+    "companies/china.md": "e9644abd67e1b598f811fcbaa34a3bb17eb9443c525af87dc70aa2a665f50932",
     "companies/china_humanoid_robot_valuation_top10_2026.md": "b941acbc5d17292270fe8ebf0f3f42ee0984b0c177bb75cb4e7cf411c2da27ed",
-    "companies/embodied_ai.md": "c670d2358158defcb1cdc6bb30a379016f4a0ceef3a364fc5d763b80952684a2",
+    "companies/embodied_ai.md": "fde6453420dc79145661eb6f2cadcd751cc3795840dc019ecd0043c264a0dfb7",
     "companies/industry_mainline.md": "37edf9f65afc1b08bbd55d9fd9cd6aa1156b9092b39cd0c06de4c6ee1c5bad79",
     "companies/industry_reports/README.md": "8305a1d42ee85a67eff3ba7e4e17b408cc3547a06e27d8630189702591a235cd",
     "companies/industry_reports/beijing_humanoid_robot_oem_14_ipo_signals_2026.md": "e97b8428a8d2816e36c0aec4d7245e4055a10480e4dace0cd3f8129ca9d848ee",
@@ -55,7 +55,7 @@
     "deployment/perception/supertac_dove_biomimetic_multimodal_tactile_sensing.md": "5420a48008c305d51516b5078dc1adbd762343a80ed308c20d0fb626a6763635",
     "deployment/perception/tactile_array_algorithms_capacitive_piezoresistive.md": "1ee7ac700444178232c9ba8d9a9dd1621a8007a7849d3cde107c694f1fcda45f",
     "deployment/pi0_deployment.md": "6349aaf6f380adce1dc484dd7e3c0bae743707264ecf58af008ca8a4a6310c23",
-    "deployment/release_tracker.md": "5e224e15ce92a6587ae481abecb13e57304aa882f33f4080197dd74e18e03f89",
+    "deployment/release_tracker.md": "dadb2326a41408591e371dcc45ad6b6db2ae61cb6a5e8330fea4e68434d6698a",
     "deployment/robot_data_collection_acceptance.md": "6aa9350bf8b9ed93252be8e17d1668a86c61008d39d74aaccf9b0191a6fa07c8",
     "deployment/robot_data_collection_landscape_2026.md": "bc9975dafa710caf0bc7acd31647d217da9a41bbca3485feb0532809eed84e6f",
     "deployment/robot_data_collection_research_catalog_2026.md": "cc908a8795e1b39cbf406b7b852a88e6031610ea2e44e65a551e7e4c301a9fbf",
@@ -96,7 +96,8 @@
     "reports/biweekly/2026-10-21.md": "0a85541e69a1a4fb6d3ffefe5af2e2d33e9aac61776777c055509c6d28895f2b",
     "reports/biweekly/2026-11-04.md": "070c0bb21d6f90f4d7f4f9cc1349cacb4aa5e241004e72d31a4b9c4ddf00723f",
     "reports/biweekly/2026-11-18.md": "0b79526b3232abcbaeea823fea99b310c9c1246496b8fe900e8f88c47bcfc94a",
-    "reports/biweekly/README.md": "60579946ffeb3a89486a56a71166300514b97fbb58b9b245c6102ca1b8d3df3f",
+    "reports/biweekly/2026-12-02.md": "bd3967e6809588c2612d46ce7a28a89f4d362b0a53fd51d1904f6f3e12916ef8",
+    "reports/biweekly/README.md": "8252a2f989dbc22b53512a88e4752c391763627fcdbbcc80cbffb9a2b9245bf3",
     "reports/biweekly/reflection_2026-02-25.md": "dfaaeecd70b68163593e4bef99cd97e4b5901078ee4c57a765ad8400e5e90319",
     "reports/biweekly/reflection_2026-02-26.md": "b98ac3ac107056cdc453a395f9a6dfdda86841fccef3340a0fce0d700e09cbfd",
     "reports/biweekly/reflection_2026-03-11.md": "c2472b11983e31dcf89102c4f6960084c53b62ab44f0190594cb493d102e2dbf",
@@ -115,8 +116,9 @@
     "reports/biweekly/reflection_2026-10-21.md": "c4e1accc3cf3a88e7d075698af4d6268d9d25bb2323e92c22f4966e688216617",
     "reports/biweekly/reflection_2026-11-04.md": "0c3bea09bb96b9e18c493a1de472b80a1f6b7fb986c407fe817ff12d653ffb59",
     "reports/biweekly/reflection_2026-11-18.md": "c3ffbf3c072e2c067ee0f2cf17f9d23d3c54cc64111bd9d6de4d7ac94f596b4c",
+    "reports/biweekly/reflection_2026-12-02.md": "f5dfb649fdb3d95cdd17faa735a9d3c237ad4cd25099db6a66ca2e3bbae4c68f",
     "theory/README.md": "8f2e1c2c1cec98ea6ae6976b64f2fb45b2632b550681ced5138c436a0523d6b1",
-    "theory/benchmark_tracker.md": "9ce376a3d1ed5d23ab9721e39d62fbf3edae45500fb590f92e74201b2b6b66c3",
+    "theory/benchmark_tracker.md": "16712246f8625fe347a3e7e7a4c876deb9f7fa1de7e2eee87113cc12191bbb98",
     "theory/deployment/README.md": "df877d2100e47bc2bf6f9efad75ee1975fa94cb0597febb0405e4156f7af7f28",
     "theory/deployment/adapting_video_models_for_robot_control_via_motion_guided_as_dissection.md": "af3e52e488c1ef1ed1a26aad3569e95b1d70346c2ba22c147bebbe2c0a9cb149",
     "theory/deployment/aegis_a_backup_reflex_for_physical_ai_dissection.md": "f8b7e2c7d8b5bf14468f23d6c0cca9cd4585b1534b5788af4c69e747ebfe81be",
@@ -282,7 +284,7 @@
     "theory/foundation/open_humanscale_an_open_recipe_for_scaling_human_and_robot_e_dissection.md": "d873e9cfdedc3e3066b73797fee0f4d394bbb367b978ee7c1074abba30e23a65",
     "theory/foundation/oxygen_unified_kv_cache_management_for_vla_inference_under_m_dissection.md": "900ef0fe3b0b1ec81a8f5043ebfd91471dbe79e27b9341f542ddfd2e31eb5a9e",
     "theory/foundation/paiworld_a_3d_consistent_world_foundation_model_for_robotic_dissection.md": "40baa2783f74ecf0808862f037288432986f9c65cd72fac032e9626e3585fa85",
-    "theory/foundation/paper_index.md": "7e090bc576a1a51591273e89e0a2b7cac1fdb623d552fc1e7af2797e0e46da01",
+    "theory/foundation/paper_index.md": "ddb4700a3035f0b14500c34a8c5fb0321eec4ee43e604fdd763e0fe76afe39df",
     "theory/foundation/particlesplat_self_supervised_object_centric_latent_particle_dissection.md": "32a84a2a5077e3c785533004839d3811cfbda305adb2e8460d2920dc71820640",
     "theory/foundation/peft_lora.md": "eb1196abe182554bc2df34d25118923a30199182b490714d540716d507e57e44",
     "theory/foundation/play2perfect_what_matters_in_dexterous_play_pretraining_for_dissection.md": "910a060921d6bf60c49b8f1399e036d3dfd8509617ba047546666660b262e079",
@@ -998,38 +1000,33 @@
     "theory/world-model/wovr_world_models_as_reliable_simulators_for_post_training_v_dissection.md": "85576201623edd2889863b5068951660bef33355a5c8f604f095702aa9124732",
     "theory/world-model/x_foresight_a_joint_vision_action_causal_forecasting_network_dissection.md": "53eaeaad41a1887bbcd20508b514a30ede50f40d0b284c71228d0b41d53b2c2b"
   },
-  "evidence_sha256": "71437f99d46c29075787a7d27fb65129a45ef7881d841ee2b48ab9e71e7abe19",
+  "evidence_sha256": "c2f1898dfdba959c60181e2dd6fbfeea93b1ac2826a41867d7f4127cf4e5fb0a",
   "notes": [
     {
       "source": "theory/frontier/reki_registering_knowledge_in_vlas_dissection.md",
       "quote": "REKI 要解决的是：VLA 只看当前帧，遇到两个看起来都像“该往对方走”的位姿时，会在 A、B 之间来回摆。它把每帧 VLM 上下文压成 32 个 register token，只把 K/V 留在 action expert 的 self-attention cache 里，让策略用极低开销看到最近约 2 秒。",
-      "reading_tip": "可先抓住短時記憶如何被放進動作專家，再區分機制主張與基準表現，避免把摘要中的定位當成獨立驗證。"
+      "reading_tip": "閱讀時可先釐清作者主張的記憶機制，再區分基準結果與真實部署限制；把效率描述視為待檢驗的工程宣稱，而非已普遍驗證的結論。"
     },
     {
       "source": "theory/tactile/n0_vtla_latent_tactile_tokens_2026.md",
       "quote": "这篇论文的核心不是给 VLA 加一路“触觉相机”，而是把触觉从观测上下文移到动作专家的预测条件上：冻结 DINOv2 编码基线差分触觉图，轻量 predictor 估计未来 50 步的接触变化 latent z，z 不进入视觉语言 prefix，只条件 action expert。",
-      "reading_tip": "閱讀時先分清觸覺表徵的放置位置與訓練階段，再把作者報告與未披露的實驗細節分開看。"
+      "reading_tip": "閱讀時宜把重點放在觸覺表徵被放在哪個條件通路，並留意論文與程式說明可能存在的版本差異；遇到未完整揭露的實驗設定，應保留判斷。"
     },
     {
       "source": "theory/tactile/vla_touch_dual_level_tactile_feedback_2025.md",
       "quote": "VLA-Touch 不是把触觉 token 塞进 VLA 继续预训练，而是把触觉拆成两个接口：高层用 Octopi 把 GelSight 序列读成语言，交给 GPT-4o 重规划；低层用 BRIDGeR 以 RDT-1B 动作为起点做触觉条件精炼。",
-      "reading_tip": "可先看雙層介面的分工，再留意模組化設計帶來的依賴與評測限制，不宜把自述結果視為獨立核驗。"
+      "reading_tip": "閱讀時可先辨別高層重規劃與低層動作精煉各自負責什麼，再評估模組化設計的取捨；把作者自述的出版與實驗狀態視為需要另行查核的背景。"
     },
     {
-      "source": "reports/biweekly/2026-11-18.md",
-      "quote": "本期可核验的采集窗口只有 11-13 至 11-18 共 6 天，11-05 至 11-12 这 8 天缺少完整采集记录。因此以下所有观察都只描述「已采集样本」，不构成对两周全周期、乃至 VLA 领域整体的判断。数据覆盖不支持趋势推断，本报告也不做趋势推断。",
-      "reading_tip": "閱讀時先注意資料覆蓋範圍，再把樣本觀察與全領域判斷區分開，避免過度外推。"
-    },
-    {
-      "source": "companies/industry_mainline.md",
-      "quote": "来源陈述：据 Agility Robotics 在 2026-11-18 发布的公告，公司任命 Daniel Diez 为总裁、Christopher Sullivan 为首席产品官、Ana Lang 为首席行政官，并称此次调整旨在支撑上市公司运营并聚焦增长。",
-      "reading_tip": "可把來源陳述與判斷分開閱讀，留意治理人事消息不等於融資或估值更新。"
+      "source": "reports/biweekly/2026-12-02.md",
+      "quote": "这十四天里，采集管线的覆盖并不完整：14 个日历日中只有 11-27 到 12-02 这 6 天有验证完整的回执，11-19 到 11-26 共 8 天缺失或未经验证。所以本期的一切描述，都只针对已采集到的样本，不代表这段时间领域内发生了什么、也没发生什么——没采到的日子，事件对我们完全是未知，不能读成\"没事发生\"。",
+      "reading_tip": "閱讀時應先注意樣本覆蓋缺口，再把報告內容理解為已採集樣本中的線索；不要把缺失期間解讀成沒有動態，也不宜把個別條目外推成整體趨勢。"
     }
   ],
   "provider": "deepseek-flash",
   "belief_recalibrated": false,
   "artifacts": {
-    "skill/references/HANDBOOK_CURRENT.md": "9a6bc73797c1fc1707f887353bb5f346bd472f026cf57e9652272cd7cd8a5a0a",
-    "skill/references/HANDBOOK_INDEX.md": "66541fc0a62c4f6e1bd8f1ab2178caff9273551453463b78ac6e480f4d444211"
+    "skill/references/HANDBOOK_CURRENT.md": "fdbacec0e56ad5aecf59c60368b5f202743bd1c3ff7837eb6e666f0a92967182",
+    "skill/references/HANDBOOK_INDEX.md": "87b3f3996c07e0e117694fe8308b7f3330a9561e6780f26feb9cafce8ebb6cb7"
   }
 }
