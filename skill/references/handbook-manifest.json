@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source_repo": "https://github.com/sou350121/VLA-Handbook",
-  "source_commit": "3664f749799a96a5ae3ea7f4cdf1d7b58869d1a4",
-  "synced_date": "2026-12-10",
+  "source_commit": "1f3c70629d5d8f117bde13068ab1345c655013d8",
+  "synced_date": "2026-12-11",
   "counts": {
-    "theory_markdown": 906,
-    "dissections": 736,
+    "theory_markdown": 907,
+    "dissections": 737,
     "company_markdown": 13,
-    "indexed_files": 1013
+    "indexed_files": 1014
   },
   "source_hashes": {
     "companies/README.md": "a65ddd199669bf954425589c1a0fcdcb15cbab7c567fa525663429311c663d38",
@@ -55,7 +55,7 @@
     "deployment/perception/supertac_dove_biomimetic_multimodal_tactile_sensing.md": "5420a48008c305d51516b5078dc1adbd762343a80ed308c20d0fb626a6763635",
     "deployment/perception/tactile_array_algorithms_capacitive_piezoresistive.md": "1ee7ac700444178232c9ba8d9a9dd1621a8007a7849d3cde107c694f1fcda45f",
     "deployment/pi0_deployment.md": "6349aaf6f380adce1dc484dd7e3c0bae743707264ecf58af008ca8a4a6310c23",
-    "deployment/release_tracker.md": "c42689b43bb89479014a1a545f163cf4d124c0c9d2046c2976fc9a01667e283e",
+    "deployment/release_tracker.md": "e0985a1a04fc60b0afb4b7f7291d67506b444247331588dfb44fca6a6d57d8af",
     "deployment/robot_data_collection_acceptance.md": "6aa9350bf8b9ed93252be8e17d1668a86c61008d39d74aaccf9b0191a6fa07c8",
     "deployment/robot_data_collection_landscape_2026.md": "bc9975dafa710caf0bc7acd31647d217da9a41bbca3485feb0532809eed84e6f",
     "deployment/robot_data_collection_research_catalog_2026.md": "cc908a8795e1b39cbf406b7b852a88e6031610ea2e44e65a551e7e4c301a9fbf",
@@ -117,8 +117,8 @@
     "reports/biweekly/reflection_2026-11-04.md": "0c3bea09bb96b9e18c493a1de472b80a1f6b7fb986c407fe817ff12d653ffb59",
     "reports/biweekly/reflection_2026-11-18.md": "c3ffbf3c072e2c067ee0f2cf17f9d23d3c54cc64111bd9d6de4d7ac94f596b4c",
     "reports/biweekly/reflection_2026-12-02.md": "f5dfb649fdb3d95cdd17faa735a9d3c237ad4cd25099db6a66ca2e3bbae4c68f",
-    "theory/README.md": "80ba4b27a1afe657b53cf788eb7739a51090cdfabdffc99d4e8b94cb26d98606",
-    "theory/benchmark_tracker.md": "551a47d4422e30cfb6f0037b0e33c40cdd6c43059eae529887f51aebad11658d",
+    "theory/README.md": "ac28f1b3e7e789e5546d6169c038ae4a6c1a473dbe28e084981d61feffac03c4",
+    "theory/benchmark_tracker.md": "e584c6c6efd66dcd20578960fc371a6578c9565aca160cbc32673709d21ee868",
     "theory/deployment/README.md": "10a6ccec8155b3e5677bf05d64a5106e3081a01021ae576d594d1b6655add83c",
     "theory/deployment/adapting_video_models_for_robot_control_via_motion_guided_as_dissection.md": "af3e52e488c1ef1ed1a26aad3569e95b1d70346c2ba22c147bebbe2c0a9cb149",
     "theory/deployment/aegis_a_backup_reflex_for_physical_ai_dissection.md": "f8b7e2c7d8b5bf14468f23d6c0cca9cd4585b1534b5788af4c69e747ebfe81be",
@@ -329,7 +329,7 @@
     "theory/foundation/what_can_a_vla_learn_from_the_agent_that_calls_it_task_level_dissection.md": "ddd3bd5c757425e29dc488d3bf0b24de95c9489750e2ffd2c957bad3affa676f",
     "theory/foundation/world_action_models_enable_continual_imitation_learning_with_dissection.md": "15abd40bd32bb17cd89e08263e36b11545815611607fa4339b4b5c8f6e7891e0",
     "theory/frontier/3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md": "331db9021b9e7f38b62f12f4af9664ec117495e5e6ed4272fbfe7e4c536dd80d",
-    "theory/frontier/README.md": "9b332f7f2b936ad73f1e0d160f9c3c1692645dccc0e5c398148108ed5fe54313",
+    "theory/frontier/README.md": "5ee3dc94e9fb5b0338b6e502bed6dbe86ab3f6c0ae0bf5f9e46c9f355c9cdb65",
     "theory/frontier/a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md": "f191329fde39102bbf1b95e815f687392ee4c4664921db9ecccf269dee6f33bb",
     "theory/frontier/a_latency_aware_framework_for_visuomotor_policy_learning_on_dissection.md": "6f6cd4721e7996279b7685d15bb7fd4c71f74eb00f837483007581c6c159c6ca",
     "theory/frontier/agentic_hill_climbing_test_time_policy_optimization_for_robo_dissection.md": "db4a274a57a7aff8d29387feb2d5af07269da96d70d12ebb890fc931e4b7eee1",
@@ -370,6 +370,7 @@
     "theory/frontier/emerging_ideas_artificial_tripartite_intelligence_a_bio_insp_dissection.md": "86832fd46119098b10c094931c09cb83c68010d11aee9b0fcf73a286e778c4da",
     "theory/frontier/enpire_agentic_robot_policy_self_improvement_in_the_real_wor_dissection.md": "e2f5675eb3cc0e1e32cfb58015ac40c3a32460e0bde6e376c7d60686e88bbde2",
     "theory/frontier/evidence_guided_counterfactual_learning_for_long_tailed_robo_dissection.md": "7e72d1eeb235e3cd3fe17a7a598ee554dcb390e08c954bee7becc3240cf84552",
+    "theory/frontier/exsm_a_compiled_physical_self_model_framework_for_embodied_f_dissection.md": "aa86966da8859efc7045f62ee3b92b9de3723e2d40f120f99f0121620c86aa9f",
     "theory/frontier/failbench_how_reliable_are_vlms_at_judging_robot_task_succes_dissection.md": "92bd215468a4abcfe81508930986b2da9bbd1a7026d5847fb9670a405e5a48e6",
     "theory/frontier/far_1_a_robotics_native_omni_model_dissection.md": "9433c9d423cc9cbe1c025614e580d37d125ab69c730eafeb3a63a39ba66dd2c3",
     "theory/frontier/faster_visuomotor_policy_learning_on_action_manifolds_via_ri_dissection.md": "869b9f934534f75b7055303c99867ece696f8a930f004b6872755dc307495dec",
@@ -1050,7 +1051,7 @@
   "provider": "deepseek-flash",
   "belief_recalibrated": false,
   "artifacts": {
-    "skill/references/HANDBOOK_CURRENT.md": "10aa57d0ad09079b1b7faba4a3ddcdb3bcf3a694bb5b669eb8411e1fbccece8f",
-    "skill/references/HANDBOOK_INDEX.md": "d8f21d401c0d103ff4237d2a9d6ee2836350010f1f756b46d08cd00f40db0f22"
+    "skill/references/HANDBOOK_CURRENT.md": "6ce891a861f5faa734a2db64e60104d8ab06abb3ad541074f463881b1e6728a7",
+    "skill/references/HANDBOOK_INDEX.md": "426fef54c4c5a9692fac16223cfb79ccbaf5601bc3de57de13e24dc75fcb9f87"
   }
 }
