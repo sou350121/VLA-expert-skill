@@ -1,53 +1,84 @@
 # VLA Expert Skill
 
-English · [中文](README.md)
+**English** · [繁體中文](README.md)　/　[Install](#install) · [Source index](skill/references/HANDBOOK_INDEX.md) · [VLA Handbook](https://github.com/sou350121/VLA-Handbook)
 
-Use published [VLA Handbook](https://github.com/sou350121/VLA-Handbook) evidence for VLA papers, architecture choices, deployment and industry questions. Read relevant sources on demand while keeping your development workflow in control.
+**The robot sees the cup and still grasps behind it. Where would you start looking?**
 
-## Current evidence and historical memory
+VLA Expert helps you use robotics research to choose an architecture, evaluate a dataset, or investigate a deployment failure. Ask for a definition and a source, or ask it to compare explanations and design a test that would tell them apart.
 
-- [Current guide](skill/references/HANDBOOK_CURRENT.md): source commit, coverage boundary and DeepSeek reading suggestions.
-- [Complete index](skill/references/HANDBOOK_INDEX.md): theory, companies, biweekly reports and deployment pages, linked to a specific commit.
-- [Manifest](skill/references/handbook-manifest.json): actual file counts, source hashes and artifact hashes.
-- [Legacy memory](skill/references/VLA_EXPERT_MEMORY.md): historical content. Its belief probabilities, phase percentages, valuations and predictions are not recalibrated by a source sync.
+<a id="use"></a>
 
-Theory Markdown counts and dissection filename counts are different; neither proves an independent paper count. A sync date does not mean every claim was independently rechecked. Preserve upstream labels for company claims, historical backfills and missing coverage.
+## Try one diagnostic question
 
-## Use
+After installation, paste this into Codex.
 
-Give brief, sourced answers for concrete lookups. For comparisons or decisions, examine mechanisms, evaluation conditions, the strongest supporting and opposing evidence, failure modes and falsifiers. Distinguish policy inference rate, control rate and action chunks. Industry announcements, plans, deliveries and independent results are different evidence.
+> `$vla-expert` Offline replay looks fine, but the gripper consistently lands behind the cup on the real robot. Compare camera–action timing, frame transforms and action chunking. What observation would rule out each explanation? What logs are missing?
 
-Do not force a three-voice debate or mechanically discount probabilities. A statement stored in memory is not automatically a verified fact. Ordinary coding and unrelated topics retain their existing workflow.
+**What should a good answer do?** If someone reports “30 Hz,” ask which clock they measured. The camera, policy and controller can all run at different rates. Check how many actions the policy predicts, how many the controller executes, and how old the observation is when the robot moves. A rate alone cannot explain the miss.
 
-## Installation
+### Other questions to try
 
-See [INSTALL.md](INSTALL.md). Copy the complete `skill/` directory, including all references.
+- **Data collection** · What states would twice as many successful demonstrations cover? Design a held-out test of failure recovery.
+- **Policy choice** · Compare Diffusion Policy and Flow Matching on the same robot, task, control rate and inference budget. Which results still fall outside that comparison?
+- **Paper review** · Did the generalization test change the object, scene or robot? Cite the experiment and its conditions.
+- **Industry claims** · Separate a demo, an order, a delivery and independent verification. Give a dated primary source for each claim you can verify.
 
-Codex project example, after checking for an existing installation:
+<a id="installation"></a>
+
+## Install
+
+Run these Bash commands from the project where you want the skill. They copy the entire skill directory and stop before copying if the destination already exists.
 
 ```bash
-git clone https://github.com/sou350121/VLA-expert-skill.git
-mkdir -p .agents/skills
-cp -r VLA-expert-skill/skill .agents/skills/vla-expert
+git clone https://github.com/sou350121/VLA-expert-skill.git &&
+mkdir -p .agents/skills &&
+test ! -e .agents/skills/vla-expert && test ! -L .agents/skills/vla-expert &&
+cp -R VLA-expert-skill/skill .agents/skills/vla-expert
 ```
 
-Claude Code uses `.claude/skills/vla-expert/`. Cursor and other tools can use the supplied adapters with the canonical skill and references through their documented context mechanism. Preserve local changes. Pulling updates in the clone does not update previously copied installations.
+<details>
+<summary>Windows installation with PowerShell</summary>
 
-## Automatic updates
+```powershell
+$dest = Join-Path "." ".agents/skills/vla-expert"
+if (Test-Path -LiteralPath $dest) { throw "Skill already installed" }
+git clone https://github.com/sou350121/VLA-expert-skill.git
+if ($LASTEXITCODE -ne 0) { throw "Clone failed" }
+New-Item -ItemType Directory -Force -Path (Split-Path -Parent $dest) | Out-Null
+Copy-Item -LiteralPath "./VLA-expert-skill/skill" -Destination $dest -Recurse
+```
 
-The existing server schedule runs at **20:00 Asia/Shanghai** without an open local computer or Codex session. The bounded, locked job verifies Git state, reads committed Handbook objects and exports the complete inventory without a date or item cap.
+</details>
 
-Changed reading-guide evidence uses the existing DeepSeek account for one bounded call. Quotes must be exact source substrings; reading suggestions cannot introduce numerical claims or URLs. No other provider is used. The job validates outputs, publishes only three generated current-source files, and verifies the remote commit. It does not rewrite historical beliefs or human research content.
+For upgrades, review local edits before replacing the installed copy. Pulling changes in the clone leaves that copy untouched.
 
-GitHub Actions retains its daily verification time and checks artifacts against the pinned upstream commit. It no longer copies an obsolete `updates` branch into `main`. Failures remain failures; a complete sync does not imply complete upstream coverage.
+[Installation, Claude Code and Cursor](INSTALL.md) · [Skill behavior](skill/SKILL.md)
 
-## Verification
+<a id="current-evidence-and-historical-memory"></a>
+<a id="automatic-updates"></a>
+
+## Follow the evidence
+
+1. The [reading guide](skill/references/HANDBOOK_CURRENT.md) identifies the source revision, coverage and suggested reading.
+2. The [complete index](skill/references/HANDBOOK_INDEX.md) links to specific versions of theory notes, deployment guides, company research and fortnightly reports.
+3. The [manifest](skill/references/handbook-manifest.json) records the source commit and file hashes. Follow the citations to the original paper or announcement before quoting results.
+
+The index refreshes daily. The sync date describes coverage, and document counts may include several notes on one paper. The [historical expert memory](skill/references/VLA_EXPERT_MEMORY.md) retains earlier judgments. Its probabilities, valuations and forecasts have not been recalibrated. Preserve labels for self-reports, historical backfills and gaps in coverage.
+
+<a id="verification"></a>
+
+<details>
+<summary><strong>Maintainers</strong> · Verify the published source bundle</summary>
+
+Run from this repository. The local Handbook clone must contain the commit pinned by the manifest.
 
 ```bash
 python -m unittest discover -s scripts -p 'test_*.py'
 python scripts/build-expert-memory.py --handbook /path/to/VLA-Handbook --check
 ```
 
-Changes to code, routing or publication policy require maintainer approval. See [AGENTS.md](AGENTS.md) for the limited generated-file maintenance scope.
+The daily job maintains only the reading guide, index and manifest. Changes to code, routing and publication policy require maintainer review. See the [maintenance rules](AGENTS.md) and [platform adapter](platforms/codex/SYSTEM_PROMPT.md).
 
-[MIT](LICENSE) · [Changelog](CHANGELOG.md)
+</details>
+
+[MIT license](LICENSE) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/sou350121/VLA-expert-skill/issues)
