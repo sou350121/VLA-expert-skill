@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "source_repo": "https://github.com/sou350121/VLA-Handbook",
-  "source_commit": "54166a38e79b66a07b602a2c26daa17ea85cd041",
-  "synced_date": "2026-12-12",
+  "source_commit": "3a65a9cde66cf702e122d36099cda9ef9ff164cf",
+  "synced_date": "2026-12-13",
   "counts": {
-    "theory_markdown": 908,
-    "dissections": 738,
+    "theory_markdown": 909,
+    "dissections": 739,
     "company_markdown": 13,
-    "indexed_files": 1015
+    "indexed_files": 1016
   },
   "source_hashes": {
     "companies/README.md": "a65ddd199669bf954425589c1a0fcdcb15cbab7c567fa525663429311c663d38",
     "companies/asia.md": "28a2aec79ac1f3b2cb63096fa382250dbad7089ce000571014f0f0a61d87ce00",
     "companies/china.md": "884127f96700532492393129cac4bc170a7f199e650d61519c4ffb4f03c85188",
     "companies/china_humanoid_robot_valuation_top10_2026.md": "b941acbc5d17292270fe8ebf0f3f42ee0984b0c177bb75cb4e7cf411c2da27ed",
-    "companies/embodied_ai.md": "fba565017798ae9989bf8f96489452d0115afcfb840b4b4985348b1b0b66631f",
+    "companies/embodied_ai.md": "1f5253df4b1d79f9a11a7a18f59390479648fd67cb2f4b4f55bb2159aaf21ee1",
     "companies/industry_mainline.md": "37edf9f65afc1b08bbd55d9fd9cd6aa1156b9092b39cd0c06de4c6ee1c5bad79",
     "companies/industry_reports/README.md": "8305a1d42ee85a67eff3ba7e4e17b408cc3547a06e27d8630189702591a235cd",
     "companies/industry_reports/beijing_humanoid_robot_oem_14_ipo_signals_2026.md": "e97b8428a8d2816e36c0aec4d7245e4055a10480e4dace0cd3f8129ca9d848ee",
@@ -29,7 +29,7 @@
     "deployment/camera_calibration_eye_in_hand.md": "4fd77986e06036cc8d5d06ae5153723116b207b7cd47cb033d7cc113951766eb",
     "deployment/community_field_notes_english.md": "1705ef13f9dc735e3ade99f372fce9d48b1241f7de7982b64b96bf18f9809bf8",
     "deployment/community_field_notes_github.md": "7cbc976bed5cb15cd2a4d3f0951b0263bc5a927cbc22986df43bd3cf4a3934bf",
-    "deployment/community_field_notes_xiaohongshu.md": "ac08dda0b29e7a47c6ae9e78fdcfe8a9db5f3bcecc6bd56aa998254dd3190037",
+    "deployment/community_field_notes_xiaohongshu.md": "206e25252521e58563397aa4ede8e912cbd870fa044bbf1bdfba421722caee75",
     "deployment/contact_rich_data_collection_2026.md": "c7b571d1c19a466e1f295b00bbf72e196ce2ce154a44c3b730ed5cada38f5ec8",
     "deployment/data_collection_solutions.md": "31ad84c6c4af1337b59de5c2f8c786042635caba1ef83cdc7e48033a1f18a565",
     "deployment/dexrobot_dexhand021_production_dexhand_2026.md": "69d4d1aa4420320b7d0d67eefd645ecd556a8889cea74d7be11f825d4d802b8c",
@@ -55,7 +55,7 @@
     "deployment/perception/supertac_dove_biomimetic_multimodal_tactile_sensing.md": "5420a48008c305d51516b5078dc1adbd762343a80ed308c20d0fb626a6763635",
     "deployment/perception/tactile_array_algorithms_capacitive_piezoresistive.md": "1ee7ac700444178232c9ba8d9a9dd1621a8007a7849d3cde107c694f1fcda45f",
     "deployment/pi0_deployment.md": "6349aaf6f380adce1dc484dd7e3c0bae743707264ecf58af008ca8a4a6310c23",
-    "deployment/release_tracker.md": "5c83f30e039d8733cf6007ed218d15628a24645b16dd102bdc3de0fb60e8c57d",
+    "deployment/release_tracker.md": "8986041e9e4ecb8a01c6e060770671c6777ee81e8108b28043bcc430721c08a9",
     "deployment/robot_data_collection_acceptance.md": "6aa9350bf8b9ed93252be8e17d1668a86c61008d39d74aaccf9b0191a6fa07c8",
     "deployment/robot_data_collection_landscape_2026.md": "bc9975dafa710caf0bc7acd31647d217da9a41bbca3485feb0532809eed84e6f",
     "deployment/robot_data_collection_research_catalog_2026.md": "cc908a8795e1b39cbf406b7b852a88e6031610ea2e44e65a551e7e4c301a9fbf",
@@ -117,8 +117,8 @@
     "reports/biweekly/reflection_2026-11-04.md": "0c3bea09bb96b9e18c493a1de472b80a1f6b7fb986c407fe817ff12d653ffb59",
     "reports/biweekly/reflection_2026-11-18.md": "c3ffbf3c072e2c067ee0f2cf17f9d23d3c54cc64111bd9d6de4d7ac94f596b4c",
     "reports/biweekly/reflection_2026-12-02.md": "f5dfb649fdb3d95cdd17faa735a9d3c237ad4cd25099db6a66ca2e3bbae4c68f",
-    "theory/README.md": "44ed6f615efc0d390735a33a8e21bcdcc9588ae1b4ab21c8eb0a5d0b74f70cd0",
-    "theory/benchmark_tracker.md": "c77b5ba05ab3888c7ab4acc7fd0e7c330fb79536b7bd56d1f110a5554f078f03",
+    "theory/README.md": "b7cb1e3759e606a848ad9e46690226e028b7b55d1a2b9de784804d3f6f84e949",
+    "theory/benchmark_tracker.md": "7d2a7822cf492187c11c92547e332cdb8df862e0fea79a7c0858b8c4147b747b",
     "theory/deployment/README.md": "10a6ccec8155b3e5677bf05d64a5106e3081a01021ae576d594d1b6655add83c",
     "theory/deployment/adapting_video_models_for_robot_control_via_motion_guided_as_dissection.md": "af3e52e488c1ef1ed1a26aad3569e95b1d70346c2ba22c147bebbe2c0a9cb149",
     "theory/deployment/aegis_a_backup_reflex_for_physical_ai_dissection.md": "f8b7e2c7d8b5bf14468f23d6c0cca9cd4585b1534b5788af4c69e747ebfe81be",
@@ -230,7 +230,7 @@
     "theory/diffusion-flow/when_one_step_is_enough_an_empirical_study_of_euler_integrat_dissection.md": "3000052752aae660072ae2e5d02678d86204a16784348eb1d93afc1716dd7784",
     "theory/diffusion-flow/x_diffusion_training_diffusion_policies_on_cross_embodiment_dissection.md": "26ae872026823d460b4026e51495b53afd748a0254f4c69a8e7c7fb7e51748f8",
     "theory/diffusion-flow/xs_vla_coupling_coarse_grained_spatial_distillation_with_lat_dissection.md": "192874c5ceee1f66eabede2789a9dfa52a2356ffca16791be8f8439d9bae2929",
-    "theory/foundation/README.md": "d4fbffd2b98d9aaee42180bbeae2c62012f4ee0f7dce65e2128079eb9d76b816",
+    "theory/foundation/README.md": "28ef66bff26f7a12bddfdde5a083ce9988b573146e6df08b7da2b06b3123a1ba",
     "theory/foundation/abot_world_05_reliable_physical_intelligence_via_scaling_dissection.md": "5f3987e87150cd44324ad763b4edf2fc7f0f1bcc2a4ccab3de2508325c725bd5",
     "theory/foundation/action_effect_memory_pretraining_for_robot_manipulation_dissection.md": "83fa8e0374950d3b382e49d1081bd075758dea7c997b245cd676dd748c69987c",
     "theory/foundation/action_qformer_structured_representation_shaping_under_actio_dissection.md": "db967078e5702e61b8a9d69d5e6207087b9c3111cb3a354b73175b1f579db489",
@@ -279,6 +279,7 @@
     "theory/foundation/lifelong_imitation_learning_with_multimodal_latent_replay_an_dissection.md": "495c52cef921e549e55469cff3f2c6f5b1d6538ad25696b0e0539d68e70d48a5",
     "theory/foundation/literature_review.md": "f6902b6a11c16887b77c9d51779a6c4d78b77aa76a1d3bf3d800d3269f2e7725",
     "theory/foundation/math_for_vla.md": "8053801d71cb68a7cb920ac6664c10f090e8753b99680195b8ccf3a55379abfd",
+    "theory/foundation/midivla_pretraining_vision_language_action_models_with_multi_dissection.md": "fb9feb0b4a080108c89eed86e330f0d46d508e9357b603885bdd83564dbad066",
     "theory/foundation/mix_qvla_task_evidence_aware_mixed_precision_quantization_of_dissection.md": "1d8715666c70bc78d73a272ee998799947129eca9aee3f79db973b306a7f4de2",
     "theory/foundation/modular_pipeline_table_generator.md": "4059470eba6060260070ecfbde40e4dcac9e24279e2df6b82a63cd1e7c1e46dd",
     "theory/foundation/multi_teacher_on_policy_distillation_for_flow_based_vision_l_dissection.md": "685ad1d446a22074179ac0b185f24b56626685b409ea632130e228e9095dfdd2",
@@ -1052,7 +1053,7 @@
   "provider": "deepseek-flash",
   "belief_recalibrated": false,
   "artifacts": {
-    "skill/references/HANDBOOK_CURRENT.md": "ed5673c2653e84e6f272b4152a77e8b8316aa63604b702bd1999220b5616deab",
-    "skill/references/HANDBOOK_INDEX.md": "6b69cf4aca1d2ddde2bc8047a758065c81b7c0e8c8563c7934bcb7dbca81a33a"
+    "skill/references/HANDBOOK_CURRENT.md": "d6ed4d11d4cc80c16a54d75d3f749f060143861321b24bfd7405e243f14da3af",
+    "skill/references/HANDBOOK_INDEX.md": "68afcfb1ea4af55d7a87448d062e0d8d965811a6fd030001d94465708c4ca293"
   }
 }
