@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "source_repo": "https://github.com/sou350121/VLA-Handbook",
-  "source_commit": "9f7389790d5f2f947bcfc864d07fa873b50073c5",
-  "synced_date": "2026-12-28",
+  "source_commit": "23e2a3bf0d8afcd8c75f64a482b778dd29c2c6e4",
+  "synced_date": "2026-12-29",
   "counts": {
     "theory_markdown": 982,
     "dissections": 812,
@@ -1133,7 +1133,7 @@
   "provider": "deepseek-flash",
   "belief_recalibrated": false,
   "artifacts": {
-    "skill/references/HANDBOOK_CURRENT.md": "9adc3a663dc21b55d30174e12a0b07e89cca6b47fecc3b73a1680f795029f1c5",
-    "skill/references/HANDBOOK_INDEX.md": "ac29f8f38759b8151f8f15249fe72d879681c2d369e00fc7fa06ec595e663d2d"
+    "skill/references/HANDBOOK_CURRENT.md": "b2995a1e92c292c14ec4a4f813b2075f853196290a9b93363d3c8c2799f73be2",
+    "skill/references/HANDBOOK_INDEX.md": "d85ca8758ee33421353d3845e2de9c24009d5ca1be62cdb730ae79258283be13"
   }
 }
