@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source_repo": "https://github.com/sou350121/VLA-Handbook",
-  "source_commit": "23e2a3bf0d8afcd8c75f64a482b778dd29c2c6e4",
+  "source_commit": "c3162ca7763719e6e3c19e72fb2c3b774b98a5a2",
   "synced_date": "2026-12-29",
   "counts": {
     "theory_markdown": 982,
@@ -120,7 +120,7 @@
     "reports/biweekly/reflection_2026-12-02.md": "f5dfb649fdb3d95cdd17faa735a9d3c237ad4cd25099db6a66ca2e3bbae4c68f",
     "reports/biweekly/reflection_2026-12-16.md": "9c533df3e9919e320e34470cbfd579e63c4a20db5e40ed3d8e0083921796c50b",
     "theory/README.md": "8a70ceea3758f18ddaab4cd6fae95a21ef88624139583d096734bc75f596d1dd",
-    "theory/benchmark_tracker.md": "633e2c1e1bd097f4693c097423fa6d9c2adb11b6e8c0c8601cb05563f4dab148",
+    "theory/benchmark_tracker.md": "2fd1d65ed5ea2c57efdc36e69206431142f379550273b19b121891aed8e1366b",
     "theory/deployment/README.md": "7ab45ca928fef06223df5e00226810387784856f7d18f189433ee51c49d9eff6",
     "theory/deployment/adapting_video_models_for_robot_control_via_motion_guided_as_dissection.md": "af3e52e488c1ef1ed1a26aad3569e95b1d70346c2ba22c147bebbe2c0a9cb149",
     "theory/deployment/aegis_a_backup_reflex_for_physical_ai_dissection.md": "f8b7e2c7d8b5bf14468f23d6c0cca9cd4585b1534b5788af4c69e747ebfe81be",
@@ -298,7 +298,7 @@
     "theory/foundation/origin_0_embracing_action_centric_physical_ai_pretraining_dissection.md": "087f52706fc6edd60a692f9a7262dbe32418bed95a3acf22c61019e845949c8e",
     "theory/foundation/oxygen_unified_kv_cache_management_for_vla_inference_under_m_dissection.md": "900ef0fe3b0b1ec81a8f5043ebfd91471dbe79e27b9341f542ddfd2e31eb5a9e",
     "theory/foundation/paiworld_a_3d_consistent_world_foundation_model_for_robotic_dissection.md": "40baa2783f74ecf0808862f037288432986f9c65cd72fac032e9626e3585fa85",
-    "theory/foundation/paper_index.md": "d79aebc9e0dac46e5989e515d965f7e0143148dcd937bf0a91526ee15e01cd3d",
+    "theory/foundation/paper_index.md": "94c0c9511aaf9057eb5aa83dd985dac1ef90e07516dfd5babfce5d6d24deb3ac",
     "theory/foundation/particlesplat_self_supervised_object_centric_latent_particle_dissection.md": "32a84a2a5077e3c785533004839d3811cfbda305adb2e8460d2920dc71820640",
     "theory/foundation/peft_lora.md": "eb1196abe182554bc2df34d25118923a30199182b490714d540716d507e57e44",
     "theory/foundation/play2perfect_what_matters_in_dexterous_play_pretraining_for_dissection.md": "910a060921d6bf60c49b8f1399e036d3dfd8509617ba047546666660b262e079",
@@ -1133,7 +1133,7 @@
   "provider": "deepseek-flash",
   "belief_recalibrated": false,
   "artifacts": {
-    "skill/references/HANDBOOK_CURRENT.md": "b2995a1e92c292c14ec4a4f813b2075f853196290a9b93363d3c8c2799f73be2",
-    "skill/references/HANDBOOK_INDEX.md": "d85ca8758ee33421353d3845e2de9c24009d5ca1be62cdb730ae79258283be13"
+    "skill/references/HANDBOOK_CURRENT.md": "40d4cf0bcc8b44efeb9c68637169e4d75878d2996a0f15bec5330715805f0400",
+    "skill/references/HANDBOOK_INDEX.md": "68e4135e8f838cb0ab1da17ef57f43bbaef24c361adad0c050f7507079af10ba"
   }
 }
