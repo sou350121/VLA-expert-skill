@@ -15,6 +15,31 @@ b = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(b)
 
 
+class FlashTests(unittest.TestCase):
+    def test_efforts_and_served_model(self):
+        sample = {'a': 'Verbatim source excerpt for review.'}
+        notes = [{'source': 'a', 'quote': sample['a'], 'reading_tip': '先核對實驗條件'}]
+        for effort in ('low', 'high', 'max', 'invalid'):
+            with patch.dict('os.environ', VLA_EXPERT_EFFORT=effort, DEEPSEEK_API_KEY='fixture'), \
+                    patch.object(b.urllib.request, 'urlopen') as call:
+                if effort == 'invalid':
+                    with self.assertRaisesRegex(ValueError, 'unsupported_flash_effort'):
+                        b.deepseek_notes(sample)
+                    call.assert_not_called()
+                    continue
+                def response(model):
+                    return io.StringIO(json.dumps({'model': model, 'choices': [{'finish_reason':'stop',
+                        'message': {'content': json.dumps({'notes':notes})}}]}))
+                call.return_value = response('deepseek-flash')
+                self.assertEqual(b.deepseek_notes(sample), notes)
+                data = json.loads(call.call_args.args[0].data)
+                self.assertEqual((data['model'], data['thinking']['type'], data['reasoning_effort']),
+                                 ('deepseek-flash', 'enabled', effort))
+                call.return_value = response('other')
+                with self.assertRaisesRegex(ValueError, 'unexpected_deepseek_model'):
+                    b.deepseek_notes(sample)
+
+
 class BundleTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
