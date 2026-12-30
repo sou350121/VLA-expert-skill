@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source_repo": "https://github.com/sou350121/VLA-Handbook",
-  "source_commit": "c3162ca7763719e6e3c19e72fb2c3b774b98a5a2",
-  "synced_date": "2026-12-29",
+  "source_commit": "cdc4f4202f06ceb87a97ef82f3fd901a28a7844b",
+  "synced_date": "2026-12-30",
   "counts": {
-    "theory_markdown": 982,
-    "dissections": 812,
+    "theory_markdown": 984,
+    "dissections": 814,
     "company_markdown": 13,
-    "indexed_files": 1091
+    "indexed_files": 1095
   },
   "source_hashes": {
     "companies/README.md": "a65ddd199669bf954425589c1a0fcdcb15cbab7c567fa525663429311c663d38",
@@ -98,7 +98,8 @@
     "reports/biweekly/2026-11-18.md": "0b79526b3232abcbaeea823fea99b310c9c1246496b8fe900e8f88c47bcfc94a",
     "reports/biweekly/2026-12-02.md": "bd3967e6809588c2612d46ce7a28a89f4d362b0a53fd51d1904f6f3e12916ef8",
     "reports/biweekly/2026-12-16.md": "3a9129868efd185d13c9492c7ea463b246247684079fa2957891ebd3e3827d96",
-    "reports/biweekly/README.md": "1e984fbbb1ca22bd9c76887c1bc11b0477580118812801ecf5a22796a05fca9c",
+    "reports/biweekly/2026-12-30.md": "53e12aef50988f006ea176a7eaa810967b166a79bbffab3cc2e6fe96d805c55f",
+    "reports/biweekly/README.md": "b05bf3f0ba1e12ba1ffc0cd082d3145958d632a161bbe1fd4b64ab3ae75c8a4b",
     "reports/biweekly/reflection_2026-02-25.md": "dfaaeecd70b68163593e4bef99cd97e4b5901078ee4c57a765ad8400e5e90319",
     "reports/biweekly/reflection_2026-02-26.md": "b98ac3ac107056cdc453a395f9a6dfdda86841fccef3340a0fce0d700e09cbfd",
     "reports/biweekly/reflection_2026-03-11.md": "c2472b11983e31dcf89102c4f6960084c53b62ab44f0190594cb493d102e2dbf",
@@ -119,8 +120,9 @@
     "reports/biweekly/reflection_2026-11-18.md": "c3ffbf3c072e2c067ee0f2cf17f9d23d3c54cc64111bd9d6de4d7ac94f596b4c",
     "reports/biweekly/reflection_2026-12-02.md": "f5dfb649fdb3d95cdd17faa735a9d3c237ad4cd25099db6a66ca2e3bbae4c68f",
     "reports/biweekly/reflection_2026-12-16.md": "9c533df3e9919e320e34470cbfd579e63c4a20db5e40ed3d8e0083921796c50b",
-    "theory/README.md": "8a70ceea3758f18ddaab4cd6fae95a21ef88624139583d096734bc75f596d1dd",
-    "theory/benchmark_tracker.md": "2fd1d65ed5ea2c57efdc36e69206431142f379550273b19b121891aed8e1366b",
+    "reports/biweekly/reflection_2026-12-30.md": "9b89ea46b7f5a0cacd7f0bab90f7ccf57dd61ee56c7cef6c9af82580b13cc0db",
+    "theory/README.md": "394fe4474c5b9078baabe27c1b4be7d1f040d81a0d5a1b73d7ccd36fe03afa86",
+    "theory/benchmark_tracker.md": "7239bf5f1dd189d80dd447ab7e9d48cf642afffcad3db8f6d291b1016d8bb26a",
     "theory/deployment/README.md": "7ab45ca928fef06223df5e00226810387784856f7d18f189433ee51c49d9eff6",
     "theory/deployment/adapting_video_models_for_robot_control_via_motion_guided_as_dissection.md": "af3e52e488c1ef1ed1a26aad3569e95b1d70346c2ba22c147bebbe2c0a9cb149",
     "theory/deployment/aegis_a_backup_reflex_for_physical_ai_dissection.md": "f8b7e2c7d8b5bf14468f23d6c0cca9cd4585b1534b5788af4c69e747ebfe81be",
@@ -298,7 +300,7 @@
     "theory/foundation/origin_0_embracing_action_centric_physical_ai_pretraining_dissection.md": "087f52706fc6edd60a692f9a7262dbe32418bed95a3acf22c61019e845949c8e",
     "theory/foundation/oxygen_unified_kv_cache_management_for_vla_inference_under_m_dissection.md": "900ef0fe3b0b1ec81a8f5043ebfd91471dbe79e27b9341f542ddfd2e31eb5a9e",
     "theory/foundation/paiworld_a_3d_consistent_world_foundation_model_for_robotic_dissection.md": "40baa2783f74ecf0808862f037288432986f9c65cd72fac032e9626e3585fa85",
-    "theory/foundation/paper_index.md": "94c0c9511aaf9057eb5aa83dd985dac1ef90e07516dfd5babfce5d6d24deb3ac",
+    "theory/foundation/paper_index.md": "943b59b847477ea88c87205c225dd7ef485b1141a00e79fe2a4055d358224ce7",
     "theory/foundation/particlesplat_self_supervised_object_centric_latent_particle_dissection.md": "32a84a2a5077e3c785533004839d3811cfbda305adb2e8460d2920dc71820640",
     "theory/foundation/peft_lora.md": "eb1196abe182554bc2df34d25118923a30199182b490714d540716d507e57e44",
     "theory/foundation/play2perfect_what_matters_in_dexterous_play_pretraining_for_dissection.md": "910a060921d6bf60c49b8f1399e036d3dfd8509617ba047546666660b262e079",
@@ -524,7 +526,7 @@
     "theory/perception/vistabot_view_robust_robot_manipulation_via_spatiotemporal_a_dissection.md": "3b69f0ddacfc4d6031fe90674895000eb05307f49f0044d8c24d5d1f4ae5404e",
     "theory/perception/waveformer_wave_equation_vision_2026.md": "1b024fd66cdd874538020b41953d54ef6f4a17218f5313e393bc8c34603656e1",
     "theory/perception/zero_1_to_3_zero_shot_one_image_to_3d_object_2023.md": "3692503faf6d8d88c88fa9d744dd49e0f4ee176e326b2233613b485739bb18b8",
-    "theory/planning/README.md": "6839f66b6220e000aa6b59bbf4bac7bfb3d290151cc89e5bbd5eee8583837b48",
+    "theory/planning/README.md": "3135e94d93383639f36ecd0b4bbc3228490823b892e43d0a5e6706e0c045032d",
     "theory/planning/a_hierarchical_spatiotemporal_action_tokenizer_for_in_contex_dissection.md": "7d36174e3ceaa66bc8c396f8906fa4d6ea1028fa90b3cf1f870e081f5370631b",
     "theory/planning/a_pattern_language_for_resilient_visual_agents_dissection.md": "2120bf65d84ffdd10c0ca33a5a3d3ba51674aaab4603e7e5c293b1cea107ae1f",
     "theory/planning/actmem_from_latent_memory_reasoning_to_grounded_robotic_acti_dissection.md": "3505760bcd010bbb9ec7d0a868e9dc547880460b88ba0c89603427612c3a51b0",
@@ -587,6 +589,7 @@
     "theory/planning/ram_dissection.md": "de7685d31517fa3cb9ed22cdae0467a0ab14acefa589b4a75029d99bbc9498c9",
     "theory/planning/rara_robust_policy_fine_tuning_through_retrieval_anchored_re_dissection.md": "cdb3616d6fd8cbd41674cac0e3ed366dab1bd1c349f9536224e94f98df02b452",
     "theory/planning/remac_self_reflective_and_self_evolving_multi_agent_collabor_dissection.md": "10df1dbdea012a8627f536ae51e9179f63c86a7a9cf83541ca5631161dcc5801",
+    "theory/planning/revisiting_embodied_chain_of_thought_for_generalizable_robot_dissection.md": "05e396bce5310ed1a0604460777491788c7144e264597a04f5558bd4ee127d68",
     "theory/planning/roboclaw_an_agentic_framework_for_scalable_long_horizon_robo_dissection.md": "377dd7e74e796a137229c78d835cc1e2e348f778b025045ffe2e9db34dc07d88",
     "theory/planning/robostream_weaving_spatio_temporal_reasoning_with_memory_in_dissection.md": "248f3fd576592c10f7ec5bec84e9be94f1710f94d35055572c3e71f9622be825",
     "theory/planning/safe_night_vla_seeing_the_unseen_via_thermal_perceptive_visi_dissection.md": "b9ffbba65bc06e57a55b95e17b397de9aa1465d2bd2e7ad2474c61c1df554bda",
@@ -749,7 +752,7 @@
     "theory/tactile/zerotouch_tactile_supervised_visual_contact_estimation_for_c_dissection.md": "7acf9c4a7936c2f1c0d2b9fe63bc389d960194b4fe239cbfe460d6d08019a788",
     "theory/vla-core/2d_or_3d_who_governs_salience_in_vla_models_tri_stage_token_dissection.md": "87a17922a83ed32da29b707526a03ce3b2aa66a75716d4e8b9baef8221d5df17",
     "theory/vla-core/3dthinkvla_endowing_vision_language_action_models_with_laten_dissection.md": "5775a472391505b35c8e9d4d7fed3f010e85ac2c9a8b5d746e70d5ac0114c94e",
-    "theory/vla-core/README.md": "695237a8353325d75b1375d44c52a9c7ad6fa97bda19794506d2aab1ced58d61",
+    "theory/vla-core/README.md": "6238488a07ab46a828ac18be01a16c2436bd8c0845bb5396b08921c66ba4f3fa",
     "theory/vla-core/abot_m0_action_manifold_learning_vla_foundation_2026.md": "a7a3fa8a7ff4370fbfea3606fab72d4db778ed5aaa5042b0f7e36700caa3ad2b",
     "theory/vla-core/act.md": "19fd05ea479d3c8b734273f9c796f02e0851ebb638ec022a187fd1624b61cf56",
     "theory/vla-core/actionground_training_free_runtime_refinement_of_frozen_vla_dissection.md": "a08f885a5fd8dd6de7d3a2bf6404d48b9689d35aa0b0b37efff74fedf5cab2a9",
@@ -849,6 +852,7 @@
     "theory/vla-core/juno_taming_predictive_latents_for_vision_language_action_mo_dissection.md": "9df504cee0a3edf0a6b3f44b3ddbf86ce582d54c44646fa5e69fe1f0cd0f3de8",
     "theory/vla-core/just_noticeable_difference_modeling_for_token_compression_in_dissection.md": "a52c271f8ab3c4633791af355dc58613d001598c270c0af4949f5f0467667fed",
     "theory/vla-core/keep_or_roll_back_out_of_loop_judges_for_self_improving_vla_dissection.md": "490ca6d41e53285276a7f5a5cc26d601eaebfc2911b2ee36029578705774c95a",
+    "theory/vla-core/keep_what_you_know_fix_as_you_go_evolving_vision_language_ac_dissection.md": "23376a3edd82a6bfff1f57a2e922e21a0cdf3eb238685bca0c3dc3922775ddd0",
     "theory/vla-core/knowing_when_to_stop_adaptive_action_chunking_via_internal_c_dissection.md": "beb25b5c617e8e94fbad483e7a9356c26b315bba3ad29504d6788a251ebae0f1",
     "theory/vla-core/lacy_a_vision_language_model_based_language_action_cycle_for_dissection.md": "f21f5a0f0884c1af51739fb0789e5ee22f5df7361db8e40b2544676cdef9e930",
     "theory/vla-core/langgap_diagnosing_and_closing_the_language_gap_in_vision_la_dissection.md": "1be6ca65cb73fd510d88df5e821c0666e7847d4bda534bd2d462444d60cb5745",
@@ -1102,38 +1106,38 @@
     "theory/world-model/wovr_world_models_as_reliable_simulators_for_post_training_v_dissection.md": "85576201623edd2889863b5068951660bef33355a5c8f604f095702aa9124732",
     "theory/world-model/x_foresight_a_joint_vision_action_causal_forecasting_network_dissection.md": "53eaeaad41a1887bbcd20508b514a30ede50f40d0b284c71228d0b41d53b2c2b"
   },
-  "evidence_sha256": "2684e2b737ed0afd06ec213de39e5c9983cb54f17b1271a0876cff56a0b34c57",
+  "evidence_sha256": "675f6874b80e26e55ff0515a3d04177855e8ad1ebcce720efba1e3cfc7e94e83",
   "notes": [
     {
       "source": "theory/frontier/reki_registering_knowledge_in_vlas_dissection.md",
       "quote": "REKI 要解决的是：VLA 只看当前帧，遇到两个看起来都像“该往对方走”的位姿时，会在 A、B 之间来回摆。它把每帧 VLM 上下文压成 32 个 register token，只把 K/V 留在 action expert 的 self-attention cache 里，让策略用极低开销看到最近约 2 秒。",
-      "reading_tip": "可先掌握它如何把短期上下文留在动作专家的缓存中，再回看评测与限制。"
+      "reading_tip": "可先抓住「短時記憶嵌入動作專家」這條主線，再回看架構與實驗；文中效率與基準主張宜視為作者報告。"
     },
     {
       "source": "theory/tactile/n0_vtla_latent_tactile_tokens_2026.md",
       "quote": "这篇论文的核心不是给 VLA 加一路“触觉相机”，而是把触觉从观测上下文移到动作专家的预测条件上：冻结 DINOv2 编码基线差分触觉图，轻量 predictor 估计未来 50 步的接触变化 latent z，z 不进入视觉语言 prefix，只条件 action expert。",
-      "reading_tip": "建議先區分觸覺是作為觀測上下文，還是作為動作專家的條件，再閱讀訓練流程與限制。"
+      "reading_tip": "建議先區分觸覺被放在觀測上下文或動作條件的位置，再讀訓練流程與實驗限制；版本差異與評測細節值得另行核對。"
     },
     {
       "source": "theory/tactile/vla_touch_dual_level_tactile_feedback_2025.md",
       "quote": "VLA-Touch 不是把触觉 token 塞进 VLA 继续预训练，而是把触觉拆成两个接口：高层用 Octopi 把 GelSight 序列读成语言，交给 GPT-4o 重规划；低层用 BRIDGeR 以 RDT-1B 动作为起点做触觉条件精炼。",
-      "reading_tip": "可先留意高層與低層介面各自處理什麼，再對照作者如何描述模組化取捨與評測限制。"
+      "reading_tip": "可把它當成松耦合的觸覺外掛來讀，留意高層重規劃與低層動作精煉的分工，以及模組化帶來的評測邊界。"
     },
     {
-      "source": "reports/biweekly/2026-12-16.md",
-      "quote": "本期留存样本覆盖 12-03 到 12-16，实际可核验的完整日只有 12 天（12-04 到 12-10、12-12 到 12-16）；12-03 仅确认采集状态，12-11 仅做过期刊复核，12-11 缺完整回执。",
-      "reading_tip": "閱讀時宜先確認資料覆蓋與缺漏，再把本期描述視為已採集樣本，而非全領域趨勢。"
+      "source": "reports/biweekly/2026-12-30.md",
+      "quote": "方法族标注只覆盖 619 篇本地留存样本，其中标注为加速的仅触觉一类（7 日 17 篇、14 日 25 篇）——这是本地标注结果，不是整个领域的方向性判断。",
+      "reading_tip": "閱讀時宜把本地樣本標註與整體領域趨勢分開，避免把報告內的覆蓋範圍當成普遍結論。"
     },
     {
       "source": "companies/industry_mainline.md",
-      "quote": "本周不存在可核验的新增融资或估值事实，管道与订单储备不能被视为资金到账或估值抬升；考虑到 Physical Intelligence 多日缺失，融资状态仍待核。",
-      "reading_tip": "閱讀時可把來源陳述與待核判斷分開，避免把計畫、管道或訂單儲備當成已實現結果。"
+      "quote": "来源陈述：据同一公告，Agility 称已获得超过 3 亿美元受合同里程碑约束的 Digit 5 多年订单。",
+      "reading_tip": "建議把訂單儲備與實際交付、收入分開理解，並留意里程碑條件，不宜把公告措辭直接當成營收訊號。"
     }
   ],
   "provider": "deepseek-flash",
   "belief_recalibrated": false,
   "artifacts": {
-    "skill/references/HANDBOOK_CURRENT.md": "40d4cf0bcc8b44efeb9c68637169e4d75878d2996a0f15bec5330715805f0400",
-    "skill/references/HANDBOOK_INDEX.md": "68e4135e8f838cb0ab1da17ef57f43bbaef24c361adad0c050f7507079af10ba"
+    "skill/references/HANDBOOK_CURRENT.md": "acbe4e66e57d21b83956e6ebec25a835233716a66cf27e7c0808e9e0029f3d1c",
+    "skill/references/HANDBOOK_INDEX.md": "fb50b158f214485da0c1f2d62a287044cf68dbae5df8bea608b85a7a6f564c09"
   }
 }
