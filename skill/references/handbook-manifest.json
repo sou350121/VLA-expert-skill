@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source_repo": "https://github.com/sou350121/VLA-Handbook",
-  "source_commit": "7052be99f993638e132fd9dd331d7895586a4d61",
-  "synced_date": "2026-12-31",
+  "source_commit": "47557818ceac7340c535f45ae806767905bc7870",
+  "synced_date": "2027-01-01",
   "counts": {
-    "theory_markdown": 989,
-    "dissections": 819,
+    "theory_markdown": 991,
+    "dissections": 821,
     "company_markdown": 13,
-    "indexed_files": 1100
+    "indexed_files": 1102
   },
   "source_hashes": {
     "companies/README.md": "a65ddd199669bf954425589c1a0fcdcb15cbab7c567fa525663429311c663d38",
@@ -28,7 +28,7 @@
     "deployment/autonomous_robot_data_collection_2026.md": "53b47c1203cd26a3c07173d479054f0ad37cf49f57282eb7a635d952c5d914fb",
     "deployment/camera_calibration_eye_in_hand.md": "4fd77986e06036cc8d5d06ae5153723116b207b7cd47cb033d7cc113951766eb",
     "deployment/community_field_notes_english.md": "1705ef13f9dc735e3ade99f372fce9d48b1241f7de7982b64b96bf18f9809bf8",
-    "deployment/community_field_notes_github.md": "d2dcac2c9c0eff8ff09b640eedda0874d016c4fbcbf205fa8f0872ef9358a8f9",
+    "deployment/community_field_notes_github.md": "651b3919471e2feb23b0e7cf9ef3ce5db037c2b542710c9eae64eded6fdd4b41",
     "deployment/community_field_notes_xiaohongshu.md": "206e25252521e58563397aa4ede8e912cbd870fa044bbf1bdfba421722caee75",
     "deployment/contact_rich_data_collection_2026.md": "c7b571d1c19a466e1f295b00bbf72e196ce2ce154a44c3b730ed5cada38f5ec8",
     "deployment/data_collection_solutions.md": "31ad84c6c4af1337b59de5c2f8c786042635caba1ef83cdc7e48033a1f18a565",
@@ -121,8 +121,8 @@
     "reports/biweekly/reflection_2026-12-02.md": "f5dfb649fdb3d95cdd17faa735a9d3c237ad4cd25099db6a66ca2e3bbae4c68f",
     "reports/biweekly/reflection_2026-12-16.md": "9c533df3e9919e320e34470cbfd579e63c4a20db5e40ed3d8e0083921796c50b",
     "reports/biweekly/reflection_2026-12-30.md": "9b89ea46b7f5a0cacd7f0bab90f7ccf57dd61ee56c7cef6c9af82580b13cc0db",
-    "theory/README.md": "4b766652493a12f28831b9a64f33c432aaa4de4223a407dd3c1fd17e91684e51",
-    "theory/benchmark_tracker.md": "11405b119f739bc3ce7d05ac131a564fb56ad577ae0f70b417712856447744b6",
+    "theory/README.md": "1023f626252b593a86e93d738d56095208c589b6a732ef29ccd2dad830da32e6",
+    "theory/benchmark_tracker.md": "c3220a3dc0774226b016b8e7896ba794b2784839874a721e55fac14c9236c133",
     "theory/deployment/README.md": "f6a6e8e9675b0a7f7d52cb52555f6a699db660a17578662d379071b8f8b0dbae",
     "theory/deployment/adapting_video_models_for_robot_control_via_motion_guided_as_dissection.md": "af3e52e488c1ef1ed1a26aad3569e95b1d70346c2ba22c147bebbe2c0a9cb149",
     "theory/deployment/aegis_a_backup_reflex_for_physical_ai_dissection.md": "f8b7e2c7d8b5bf14468f23d6c0cca9cd4585b1534b5788af4c69e747ebfe81be",
@@ -241,7 +241,7 @@
     "theory/diffusion-flow/when_one_step_is_enough_an_empirical_study_of_euler_integrat_dissection.md": "3000052752aae660072ae2e5d02678d86204a16784348eb1d93afc1716dd7784",
     "theory/diffusion-flow/x_diffusion_training_diffusion_policies_on_cross_embodiment_dissection.md": "26ae872026823d460b4026e51495b53afd748a0254f4c69a8e7c7fb7e51748f8",
     "theory/diffusion-flow/xs_vla_coupling_coarse_grained_spatial_distillation_with_lat_dissection.md": "192874c5ceee1f66eabede2789a9dfa52a2356ffca16791be8f8439d9bae2929",
-    "theory/foundation/README.md": "540b51205cd3f4628c9d3452700b7ca646f2e523dac09390e9fe3b630803dcc8",
+    "theory/foundation/README.md": "746126998701d9735e0ee224e5e86d12834f433cbf78b4f7fa80745f373238c5",
     "theory/foundation/abot_world_05_reliable_physical_intelligence_via_scaling_dissection.md": "5f3987e87150cd44324ad763b4edf2fc7f0f1bcc2a4ccab3de2508325c725bd5",
     "theory/foundation/action_effect_memory_pretraining_for_robot_manipulation_dissection.md": "83fa8e0374950d3b382e49d1081bd075758dea7c997b245cd676dd748c69987c",
     "theory/foundation/action_qformer_structured_representation_shaping_under_actio_dissection.md": "db967078e5702e61b8a9d69d5e6207087b9c3111cb3a354b73175b1f579db489",
@@ -301,7 +301,7 @@
     "theory/foundation/origin_0_embracing_action_centric_physical_ai_pretraining_dissection.md": "087f52706fc6edd60a692f9a7262dbe32418bed95a3acf22c61019e845949c8e",
     "theory/foundation/oxygen_unified_kv_cache_management_for_vla_inference_under_m_dissection.md": "900ef0fe3b0b1ec81a8f5043ebfd91471dbe79e27b9341f542ddfd2e31eb5a9e",
     "theory/foundation/paiworld_a_3d_consistent_world_foundation_model_for_robotic_dissection.md": "40baa2783f74ecf0808862f037288432986f9c65cd72fac032e9626e3585fa85",
-    "theory/foundation/paper_index.md": "7385cab07cf3c9c8ec33ba56d81e04881475cf13bb508183339830447baef7e0",
+    "theory/foundation/paper_index.md": "dde507feb4e905766497101d1ad47d409637c083b12133192a8f84090c60d04b",
     "theory/foundation/particlesplat_self_supervised_object_centric_latent_particle_dissection.md": "32a84a2a5077e3c785533004839d3811cfbda305adb2e8460d2920dc71820640",
     "theory/foundation/peft_lora.md": "eb1196abe182554bc2df34d25118923a30199182b490714d540716d507e57e44",
     "theory/foundation/play2perfect_what_matters_in_dexterous_play_pretraining_for_dissection.md": "910a060921d6bf60c49b8f1399e036d3dfd8509617ba047546666660b262e079",
@@ -322,6 +322,7 @@
     "theory/foundation/roboworld_fast_and_reliable_neural_simulators_for_generalist_dissection.md": "97e6564431c11121f0a7a1938c18f5e1654acf11605335e4b01034d9c77d6b72",
     "theory/foundation/sacq_structure_aware_codebook_quantization_for_ultra_low_bit_dissection.md": "7c2ac62908b89d3c9513532d5aa462688468a61d757c0b361e12daec913f16a4",
     "theory/foundation/scaling_bimanual_household_manipulation_from_1500_hours_of_d_dissection.md": "b9c357057e1461f6adcad0916073b71422ab66c508a6185434c72b4dec73a68a",
+    "theory/foundation/scaling_dexterous_manipulation_via_action_representation_pre_dissection.md": "22fb259400b38e17d9b872a5f738ba8d7e41b3dbe5e41448bada7385662bbfbf",
     "theory/foundation/self_supervised_learning.md": "ab9b55f3665ca4fbacb424191a0f90b7b6060d2cb1814a497b0e05517c372f4c",
     "theory/foundation/shallow_pi_knowledge_distillation_flow_vla_2026.md": "a581a6d5615f8514d843c346cf7855c024be15e1091dcd0ff10f3b1dfe0b928e",
     "theory/foundation/simuscene_simulation_ready_compositional_3d_scene_reconstruc_dissection.md": "e72e1c2d630d040e7b6612ac20611162ccd99f5e223e291d4a5f598750d77226",
@@ -343,7 +344,7 @@
     "theory/foundation/what_can_a_vla_learn_from_the_agent_that_calls_it_task_level_dissection.md": "ddd3bd5c757425e29dc488d3bf0b24de95c9489750e2ffd2c957bad3affa676f",
     "theory/foundation/world_action_models_enable_continual_imitation_learning_with_dissection.md": "15abd40bd32bb17cd89e08263e36b11545815611607fa4339b4b5c8f6e7891e0",
     "theory/frontier/3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md": "331db9021b9e7f38b62f12f4af9664ec117495e5e6ed4272fbfe7e4c536dd80d",
-    "theory/frontier/README.md": "eae81282f7a38b63f779521fe0f230ea7aa437721b93e532fe76022c6601413d",
+    "theory/frontier/README.md": "7ccfe038df76cbc4db3618f0df8c86b74af4d2f88d154b1c0551ed295d8163e1",
     "theory/frontier/a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md": "f191329fde39102bbf1b95e815f687392ee4c4664921db9ecccf269dee6f33bb",
     "theory/frontier/a_latency_aware_framework_for_visuomotor_policy_learning_on_dissection.md": "6f6cd4721e7996279b7685d15bb7fd4c71f74eb00f837483007581c6c159c6ca",
     "theory/frontier/agentic_hill_climbing_test_time_policy_optimization_for_robo_dissection.md": "db4a274a57a7aff8d29387feb2d5af07269da96d70d12ebb890fc931e4b7eee1",
@@ -356,6 +357,7 @@
     "theory/frontier/beyond_viewpoint_generalization_what_multi_view_demonstratio_dissection.md": "20e1081c6296f05d70ead1277666eb8680e42a34f131fc2fa765275d921abcfe",
     "theory/frontier/burger_benchmarking_and_understanding_robotic_generalization_dissection.md": "ed939d404048a06db9f5a6680ac659f22efe7f1475d9f1846a573a6a4187161d",
     "theory/frontier/can_llms_debug_robots_by_editing_their_weights_dissection.md": "9292c32a4a8db0da5fd99c693df21c0d289d76ecf2470b1bded46bd966a38e5c",
+    "theory/frontier/cfg_dagger_learning_from_corrections_steering_away_from_mist_dissection.md": "5a48eeeddb5444e82495e51cca20401468a85c802906093b26f0d03450900cb1",
     "theory/frontier/charm_benchmarking_capability_to_harm_generalization_in_gene_dissection.md": "6da1efe0bbdec9296f78bd8cb6b730b5cfc948362890aabfa9ea44d53e4dfea8",
     "theory/frontier/classic_gnns_strong_baselines_node_classification_2024.md": "291febc7fe2e694693c292c42d4140e2ce406cd49aa8bffab18a46c67b36605d",
     "theory/frontier/claude_code_memory_architecture_applied_to_vla_2026.md": "44a00a5c1badb45ac174c8201bab3ebc4c989af0095f0029308ddb7916d102b9",
@@ -1142,7 +1144,7 @@
   "provider": "deepseek-flash",
   "belief_recalibrated": false,
   "artifacts": {
-    "skill/references/HANDBOOK_CURRENT.md": "b735e24df03c33368047cb8ec724ce2acd71a8ca2119bc579174f46693717cad",
-    "skill/references/HANDBOOK_INDEX.md": "aeadb8b09f0cb25f5d64ba7f332ecd87f4e10618223cc346ddcef707c91e31aa"
+    "skill/references/HANDBOOK_CURRENT.md": "db5e4773c22b42e38e5039663f7301ed5d5c6e026528edb68ccb0510bda9c8aa",
+    "skill/references/HANDBOOK_INDEX.md": "e743fd3f1cf0502fb82bf30cc0194aa877241998adc6a6ec6f7c635bb22506f3"
   }
 }
